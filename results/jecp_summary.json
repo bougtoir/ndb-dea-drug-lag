@@ -1,0 +1,835 @@
+{
+  "study_design": "Descriptive national utilization and measurement-validity evaluation using Japan NDB Open Data editions 1-11 (FY2014-FY2024; n=11 annual observations). Aggregate diagnosis-unlinked dispensing data; not unique patient counts.",
+  "fiscal_year_range": [
+    2014,
+    2024
+  ],
+  "n_fiscal_years": 11,
+  "n_target_rows": 417,
+  "n_suppressed_target_cells": 113,
+  "n_unpublished_product_sheet_years_bounded": 293,
+  "hcv_specific_daa": {
+    "indication_status": "HCV-specific (all 9 interferon-free DAA products carry exclusively HCV indications in Japan)",
+    "n_products": 9,
+    "n_anchor_regimens": 7,
+    "tablets_by_fy": {
+      "2014": 6736615.9,
+      "2015": 19374861.0,
+      "2016": 6783118.0,
+      "2017": 5062848.0,
+      "2018": 5051120.0,
+      "2019": 3165028.0,
+      "2020": 2356769.0,
+      "2021": 1994076.0,
+      "2022": 1545191.0,
+      "2023": 1527987.0,
+      "2024": 1164534.0
+    },
+    "tablets_upper_bound_by_fy": {
+      "2014": 6736615.9,
+      "2015": 19374861.0,
+      "2016": 6783118.0,
+      "2017": 5359335.0,
+      "2018": 5884327.0,
+      "2019": 4243392.7,
+      "2020": 3141291.0,
+      "2021": 2557265.5,
+      "2022": 2068922.5,
+      "2023": 1966572.0,
+      "2024": 1184514.0
+    },
+    "tablets_fy_first": 6736615.9,
+    "tablets_peak_fy": 2015,
+    "tablets_peak_value": 19374861.0,
+    "tablets_fy_last": 1164534.0,
+    "tablets_pct_change_first_to_peak": 187.6,
+    "tablets_pct_change_peak_to_last": -94.0,
+    "tablets_upper_bound_fy_last": 1184514.0,
+    "tablets_upper_bound_pct_change_peak_to_last": -93.9,
+    "tablets_pct_hidden_max_overall": 34.1,
+    "tablets_pct_hidden_max_fy2024": 1.7,
+    "courses_by_fy": {
+      "2014": 13404.5,
+      "2015": 89858.3,
+      "2016": 60598.0,
+      "2017": 35291.5,
+      "2018": 30472.6,
+      "2019": 20275.1,
+      "2020": 15052.1,
+      "2021": 12711.6,
+      "2022": 9799.4,
+      "2023": 10174.2,
+      "2024": 7861.5
+    },
+    "courses_longer_duration_by_fy": {
+      "2014": 13404.5,
+      "2015": 89858.3,
+      "2016": 60598.0,
+      "2017": 32902.6,
+      "2018": 21852.8,
+      "2019": 14354.2,
+      "2020": 10700.0,
+      "2021": 9027.4,
+      "2022": 6792.7,
+      "2023": 6423.1,
+      "2024": 5025.8
+    },
+    "courses_upper_bound_by_fy": {
+      "2014": 13404.5,
+      "2015": 89858.3,
+      "2016": 60598.0,
+      "2017": 36173.9,
+      "2018": 36179.3,
+      "2019": 27698.7,
+      "2020": 20380.7,
+      "2021": 16536.9,
+      "2022": 13255.9,
+      "2023": 13157.7,
+      "2024": 7986.4
+    },
+    "courses_fy_first": 13404.5,
+    "courses_peak_fy": 2015,
+    "courses_peak_value": 89858.3,
+    "courses_fy_last": 7861.5,
+    "courses_upper_bound_fy_last": 7986.4,
+    "courses_pct_change_first_to_peak": 570.4,
+    "courses_pct_change_peak_to_last": -91.3,
+    "courses_upper_bound_pct_change_peak_to_last": -91.1,
+    "courses_cumulative": 305498.6,
+    "courses_cumulative_longer_duration": 270939.4,
+    "courses_cumulative_upper_bound": 335230.3,
+    "tablets_segmented": {
+      "knot_fy": 2015,
+      "n_obs_up_to_knot": 2,
+      "pre_peak_caution": "The pre-peak segment is informed by only the observations up to the knot; with a knot in the second fiscal year this is a two-point increment, not an estimated trend, and its interval is correspondingly wide. Reported for completeness, not for interpretation as a rate.",
+      "pre_peak_annual_rate_pct": 64.23756910876195,
+      "pre_peak_annual_rate_hac95": [
+        12.050252608082301,
+        140.73108698025098
+      ],
+      "pre_peak_annual_rate_boot95": [
+        -13.549354891413603,
+        154.45708390751375
+      ],
+      "post_peak_annual_rate_pct": -23.757004250581993,
+      "post_peak_annual_rate_boot95": [
+        -27.45145973140202,
+        -19.905715329553647
+      ],
+      "post_peak_slope_p": 3.28695993031204e-16,
+      "n_obs_from_knot": 10,
+      "slope_change_logunits": -0.7673884195091762,
+      "slope_change_hac95": [
+        -1.211484579883703,
+        -0.3232922591346495
+      ],
+      "slope_change_p": 0.0007071942406844778,
+      "n_obs": 11
+    },
+    "tablets_segmented_upper_bound": {
+      "knot_fy": 2015,
+      "n_obs_up_to_knot": 2,
+      "pre_peak_caution": "The pre-peak segment is informed by only the observations up to the knot; with a knot in the second fiscal year this is a two-point increment, not an estimated trend, and its interval is correspondingly wide. Reported for completeness, not for interpretation as a rate.",
+      "pre_peak_annual_rate_pct": 75.78026588700651,
+      "pre_peak_annual_rate_hac95": [
+        23.56724120802669,
+        150.055771847236
+      ],
+      "pre_peak_annual_rate_boot95": [
+        -1.9642925344878819,
+        171.54865036704598
+      ],
+      "post_peak_annual_rate_pct": -22.180625515948005,
+      "post_peak_annual_rate_boot95": [
+        -25.64203630264277,
+        -18.556343163070288
+      ],
+      "post_peak_slope_p": 5.473951794471925e-19,
+      "n_obs_from_knot": 10,
+      "slope_change_logunits": -0.8148442962080713,
+      "slope_change_hac95": [
+        -1.221315426574585,
+        -0.40837316584155764
+      ],
+      "slope_change_p": 8.526459260279014e-05,
+      "n_obs": 11
+    },
+    "courses_segmented": {
+      "knot_fy": 2015,
+      "n_obs_up_to_knot": 2,
+      "pre_peak_caution": "The pre-peak segment is informed by only the observations up to the knot; with a knot in the second fiscal year this is a two-point increment, not an estimated trend, and its interval is correspondingly wide. Reported for completeness, not for interpretation as a rate.",
+      "pre_peak_annual_rate_pct": 419.9164770436258,
+      "pre_peak_annual_rate_hac95": [
+        307.9012811408723,
+        562.6925572418097
+      ],
+      "pre_peak_annual_rate_boot95": [
+        267.0492322592828,
+        615.1242192191412
+      ],
+      "post_peak_annual_rate_pct": -23.28850692341242,
+      "post_peak_annual_rate_boot95": [
+        -25.91709191735328,
+        -20.652074587165103
+      ],
+      "post_peak_slope_p": 2.943271772601887e-28,
+      "n_obs_from_knot": 10,
+      "slope_change_logunits": -1.9136166359121205,
+      "slope_change_hac95": [
+        -2.1978948754848404,
+        -1.6293383963394006
+      ],
+      "slope_change_p": 9.566316157768962e-40,
+      "n_obs": 11
+    },
+    "courses_segmented_longer_duration": {
+      "knot_fy": 2015,
+      "n_obs_up_to_knot": 2,
+      "pre_peak_caution": "The pre-peak segment is informed by only the observations up to the knot; with a knot in the second fiscal year this is a two-point increment, not an estimated trend, and its interval is correspondingly wide. Reported for completeness, not for interpretation as a rate.",
+      "pre_peak_annual_rate_pct": 403.6422585438495,
+      "pre_peak_annual_rate_hac95": [
+        266.90930102197024,
+        591.3303202852333
+      ],
+      "pre_peak_annual_rate_boot95": [
+        229.91427157718113,
+        657.5020305942941
+      ],
+      "post_peak_annual_rate_pct": -27.252014367918477,
+      "post_peak_annual_rate_boot95": [
+        -30.301794202900233,
+        -24.133577616438476
+      ],
+      "post_peak_slope_p": 2.8044163059602098e-27,
+      "n_obs_from_knot": 10,
+      "slope_change_logunits": -1.9348649948022523,
+      "slope_change_hac95": [
+        -2.3025330297629183,
+        -1.5671969598415862
+      ],
+      "slope_change_p": 6.067527522611511e-25,
+      "n_obs": 11
+    },
+    "courses_segmented_upper_bound": {
+      "knot_fy": 2015,
+      "n_obs_up_to_knot": 2,
+      "pre_peak_caution": "The pre-peak segment is informed by only the observations up to the knot; with a knot in the second fiscal year this is a two-point increment, not an estimated trend, and its interval is correspondingly wide. Reported for completeness, not for interpretation as a rate.",
+      "pre_peak_annual_rate_pct": 455.9022718920779,
+      "pre_peak_annual_rate_hac95": [
+        367.7685956793563,
+        560.6414768951362
+      ],
+      "pre_peak_annual_rate_boot95": [
+        322.78692635917963,
+        636.5017729890059
+      ],
+      "post_peak_annual_rate_pct": -21.599072019122467,
+      "post_peak_annual_rate_boot95": [
+        -23.56212383973446,
+        -19.569801474001647
+      ],
+      "post_peak_slope_p": 1.2890768356557878e-59,
+      "n_obs_from_knot": 10,
+      "slope_change_logunits": -1.9587567450458558,
+      "slope_change_hac95": [
+        -2.158682957297352,
+        -1.7588305327943599
+      ],
+      "slope_change_p": 3.5237502664905725e-82,
+      "n_obs": 11
+    },
+    "per_product": {
+      "asunaprevir": {
+        "is_anchor": false,
+        "units_per_course": 336.0,
+        "cumulative_tablets": 14481830.0,
+        "cumulative_courses": 43100.7,
+        "tablets_by_fy": {
+          "2014": 4484657.0,
+          "2015": 9356292.0,
+          "2016": 640881.0,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 13347.2,
+          "2015": 27846.1,
+          "2016": 1907.4,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "daclatasvir": {
+        "is_anchor": true,
+        "units_per_course": 168.0,
+        "cumulative_tablets": 7333247.9,
+        "cumulative_courses": 43650.3,
+        "tablets_by_fy": {
+          "2014": 2251958.9,
+          "2015": 4753678.0,
+          "2016": 327611.0,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 13404.5,
+          "2015": 28295.7,
+          "2016": 1950.1,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "elbasvir": {
+        "is_anchor": true,
+        "units_per_course": 84.0,
+        "cumulative_tablets": 821683.0,
+        "cumulative_courses": 9781.9,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 134328.0,
+          "2017": 630813.0,
+          "2018": 56542.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 1599.1,
+          "2017": 7509.7,
+          "2018": 673.1,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "glecaprevir/pibrentasvir": {
+        "is_anchor": true,
+        "units_per_course": 168.0,
+        "cumulative_tablets": 16189957.0,
+        "cumulative_courses": 96368.9,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 0.0,
+          "2017": 1203985.0,
+          "2018": 4344355.0,
+          "2019": 2805095.0,
+          "2020": 2184793.0,
+          "2021": 1852610.0,
+          "2022": 1444075.0,
+          "2023": 1346716.0,
+          "2024": 1008328.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 0.0,
+          "2017": 7166.6,
+          "2018": 25859.3,
+          "2019": 16697.0,
+          "2020": 13004.7,
+          "2021": 11027.4,
+          "2022": 8595.7,
+          "2023": 8016.2,
+          "2024": 6002.0
+        }
+      },
+      "grazoprevir": {
+        "is_anchor": false,
+        "units_per_course": 84.0,
+        "cumulative_tablets": 1906060.0,
+        "cumulative_courses": 22691.1,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 267870.0,
+          "2017": 1259567.0,
+          "2018": 319248.0,
+          "2019": 59375.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 3188.9,
+          "2017": 14994.8,
+          "2018": 3800.6,
+          "2019": 706.8,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "ledipasvir/sofosbuvir": {
+        "is_anchor": true,
+        "units_per_course": 84.0,
+        "cumulative_tablets": 7522935.0,
+        "cumulative_courses": 89558.9,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 3010098.0,
+          "2016": 2748462.0,
+          "2017": 790100.0,
+          "2018": 330975.0,
+          "2019": 240881.0,
+          "2020": 169098.0,
+          "2021": 140067.0,
+          "2022": 77347.0,
+          "2023": 0.0,
+          "2024": 15907.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 35834.5,
+          "2016": 32719.8,
+          "2017": 9406.0,
+          "2018": 3940.2,
+          "2019": 2867.6,
+          "2020": 2013.1,
+          "2021": 1667.5,
+          "2022": 920.8,
+          "2023": 0.0,
+          "2024": 189.4
+        }
+      },
+      "ombitasvir/paritaprevir/ritonavir": {
+        "is_anchor": true,
+        "units_per_course": 168.0,
+        "cumulative_tablets": 1901539.0,
+        "cumulative_courses": 11318.7,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 187272.0,
+          "2016": 1240660.0,
+          "2017": 473607.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 1114.7,
+          "2016": 7384.9,
+          "2017": 2819.1,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "sofosbuvir": {
+        "is_anchor": true,
+        "units_per_course": 84.0,
+        "cumulative_tablets": 4195603.0,
+        "cumulative_courses": 49947.6,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 2067521.0,
+          "2016": 1423306.0,
+          "2017": 704776.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 24613.3,
+          "2016": 16944.1,
+          "2017": 8390.2,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0
+        }
+      },
+      "sofosbuvir/velpatasvir": {
+        "is_anchor": true,
+        "units_per_course": 84.0,
+        "cumulative_tablets": 409293.0,
+        "cumulative_courses": 4872.6,
+        "tablets_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 0.0,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 59677.0,
+          "2020": 2878.0,
+          "2021": 1399.0,
+          "2022": 23769.0,
+          "2023": 181271.0,
+          "2024": 140299.0
+        },
+        "courses_by_fy": {
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 0.0,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 710.4,
+          "2020": 34.3,
+          "2021": 16.7,
+          "2022": 283.0,
+          "2023": 2158.0,
+          "2024": 1670.2
+        }
+      }
+    }
+  },
+  "mixed_indication_legacy_peginterferon": {
+    "indication_status": "Mixed-indication (NOT HCV-specific): peginterferon alfa-2a (Pegasys) carries both chronic HCV and chronic active HBV indications in Japan (HBV approved Sept 2011); peginterferon alfa-2b (Pegintron) carried chronic HCV/compensated cirrhosis indications and gained adjuvant Stage III malignant melanoma approval in May 2015.",
+    "aggregate_by_fy": {
+      "2014": 619332.8,
+      "2015": 131080.5,
+      "2016": 33688.0,
+      "2017": 21176.1,
+      "2018": 14162.5,
+      "2019": 10961.2,
+      "2020": 8012.8,
+      "2021": 7533.8,
+      "2022": 7072.6,
+      "2023": 4836.5,
+      "2024": 4239.5
+    },
+    "aggregate_upper_bound_by_fy": {
+      "2014": 621330.8,
+      "2015": 134077.5,
+      "2016": 35686.0,
+      "2017": 24173.1,
+      "2018": 17159.5,
+      "2019": 13958.2,
+      "2020": 11009.8,
+      "2021": 10530.8,
+      "2022": 9070.6,
+      "2023": 6834.5,
+      "2024": 6237.5
+    },
+    "alfa_2a_by_fy": {
+      "2014": 317049.5,
+      "2015": 78974.3,
+      "2016": 30006.3,
+      "2017": 19054.5,
+      "2018": 13113.5,
+      "2019": 10961.2,
+      "2020": 8012.8,
+      "2021": 7533.8,
+      "2022": 7072.6,
+      "2023": 4836.5,
+      "2024": 4239.5
+    },
+    "alfa_2b_by_fy": {
+      "2014": 302283.3,
+      "2015": 52106.2,
+      "2016": 3681.7,
+      "2017": 2121.6,
+      "2018": 1049.0,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0
+    },
+    "alfa_2a_share_pct_by_fy": {
+      "2014": 51.2,
+      "2015": 60.2,
+      "2016": 89.1,
+      "2017": 90.0,
+      "2018": 92.6,
+      "2019": 100.0,
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0
+    },
+    "alfa_2b_share_pct_by_fy": {
+      "2014": 48.8,
+      "2015": 39.8,
+      "2016": 10.9,
+      "2017": 10.0,
+      "2018": 7.4,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0
+    },
+    "cumulative_total": 862096.3,
+    "cumulative_alfa_2a": 500854.5,
+    "cumulative_alfa_2b": 361241.8,
+    "cumulative_alfa_2a_share_pct": 58.1,
+    "aggregate_fy_first": 619332.8,
+    "aggregate_fy_last": 4239.5,
+    "aggregate_pct_change_first_to_last": -99.3,
+    "alfa_2a_pct_change_first_to_last": -98.7,
+    "aggregate_decay": {
+      "drug": "peginterferon",
+      "fy_used": [
+        2014,
+        2024
+      ],
+      "fy_used_note": "Fiscal years with positive dispensing; the series remains positive through the final fiscal year.",
+      "years_with_year_on_year_increase": [],
+      "annual_change_pct": -33.83901764303001,
+      "annual_change_hac95": [
+        -43.975605295605256,
+        -21.86840019360483
+      ],
+      "annual_change_boot95": [
+        -41.51642410258587,
+        -25.10788099510305
+      ],
+      "annual_change_p": 1.1254762291949143e-06,
+      "n_obs": 11
+    },
+    "aggregate_decay_upper_bound": {
+      "drug": "peginterferon",
+      "fy_used": [
+        2014,
+        2024
+      ],
+      "fy_used_note": "Fiscal years with positive dispensing; the series remains positive through the final fiscal year.",
+      "years_with_year_on_year_increase": [],
+      "annual_change_pct": -31.194155119215196,
+      "annual_change_hac95": [
+        -41.56990755119989,
+        -18.975923341092702
+      ],
+      "annual_change_boot95": [
+        -38.97592144181717,
+        -22.45657331531861
+      ],
+      "annual_change_p": 7.357227403567782e-06,
+      "n_obs": 11
+    },
+    "alfa_2a_decay": {
+      "drug": "peginterferon_alfa_2a",
+      "fy_used": [
+        2014,
+        2024
+      ],
+      "fy_used_note": "Fiscal years with positive dispensing; the series remains positive through the final fiscal year.",
+      "years_with_year_on_year_increase": [],
+      "annual_change_pct": -30.123663309715255,
+      "annual_change_hac95": [
+        -38.70548486814383,
+        -20.340304205842685
+      ],
+      "annual_change_boot95": [
+        -36.500018939891255,
+        -23.09988507028531
+      ],
+      "annual_change_p": 8.259526416786046e-08,
+      "n_obs": 11
+    },
+    "alfa_2b_decay": {
+      "drug": "peginterferon_alfa_2b",
+      "fy_used": [
+        2014,
+        2018
+      ],
+      "fy_used_note": "Fiscal years with published (non-suppressed) dispensing; from the following fiscal year onward the drug was below the NDB publication threshold (not listed or shown as '-').",
+      "years_with_year_on_year_increase": [],
+      "annual_change_pct": -76.6089512258012,
+      "annual_change_hac95": [
+        -82.57299159064185,
+        -68.6038389432843
+      ],
+      "annual_change_boot95": [
+        -83.67355467581261,
+        -66.50178698922562
+      ],
+      "annual_change_p": 3.876012201752178e-22,
+      "n_obs": 5
+    }
+  },
+  "mixed_indication_conventional_ifn": {
+    "indication_status": "Mixed-indication (non-HCV-specific comparator: HBV, HCV, renal cell carcinoma, CML, melanoma, etc.)",
+    "by_fy": {
+      "2014": 326801.6,
+      "2015": 224563.2,
+      "2016": 168967.0,
+      "2017": 130383.5,
+      "2018": 103120.0,
+      "2019": 75458.5,
+      "2020": 54982.0,
+      "2021": 45146.5,
+      "2022": 35298.0,
+      "2023": 21673.0,
+      "2024": 16816.0
+    },
+    "fy_first": 326801.6,
+    "fy_last": 16816.0,
+    "pct_change_first_to_last": -94.9,
+    "decay": {
+      "drug": "interferon_conventional",
+      "fy_used": [
+        2014,
+        2024
+      ],
+      "fy_used_note": "Fiscal years with positive dispensing; the series remains positive through the final fiscal year.",
+      "years_with_year_on_year_increase": [],
+      "annual_change_pct": -24.993247094818404,
+      "annual_change_hac95": [
+        -25.870784775363365,
+        -24.105321170199336
+      ],
+      "annual_change_boot95": [
+        -25.789332350739635,
+        -24.203543143863577
+      ],
+      "annual_change_p": 0.0,
+      "n_obs": 11
+    }
+  },
+  "restricted_hcv_specific_legacy_pi": {
+    "indication_status": "HCV-specific restricted legacy marker (telaprevir, simeprevir, vaniprevir): exclusively approved for chronic HCV genotype 1 in combination with peginterferon + ribavirin.",
+    "by_fy": {
+      "2014": 826748.0,
+      "2015": 173122.0,
+      "2016": 0.0,
+      "2017": 0.0,
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0
+    },
+    "upper_bound_by_fy": {
+      "2014": 1132423.0,
+      "2015": 342749.2,
+      "2016": 284822.8,
+      "2017": 444730.5,
+      "2018": 530758.5,
+      "2019": 506392.6,
+      "2020": 336918.0,
+      "2021": 241864.5,
+      "2022": 233392.5,
+      "2023": 187965.0,
+      "2024": 8991.0
+    },
+    "fy_first": 826748.0,
+    "fy_2015": 173122.0,
+    "first_year_below_threshold": 2016,
+    "upper_bound_fy_last": 8991.0
+  },
+  "regimen_mixed_ribavirin": {
+    "indication_status": "HCV-specific by regulatory indication (Copegus, Rebetol), but regimen-mixed across interferon-based therapy and interferon-free sofosbuvir + ribavirin (and later SOF/VEL + RBV).",
+    "by_fy": {
+      "2014": 10166158.7,
+      "2015": 8100850.3,
+      "2016": 4849659.8,
+      "2017": 2687889.9,
+      "2018": 3124.5,
+      "2019": 62956.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 28508.0
+    },
+    "upper_bound_by_fy": {
+      "2014": 10166158.7,
+      "2015": 8100850.3,
+      "2016": 4849659.8,
+      "2017": 2687889.9,
+      "2018": 178256.5,
+      "2019": 180144.5,
+      "2020": 112306.0,
+      "2021": 80621.5,
+      "2022": 77797.5,
+      "2023": 62561.0,
+      "2024": 29507.0
+    },
+    "fy_first": 10166158.7,
+    "fy_last": 28508.0,
+    "pct_change_first_to_last": -99.7,
+    "decay": {
+      "drug": "ribavirin",
+      "fy_used": [
+        2014,
+        2024
+      ],
+      "fy_used_note": "Fiscal years with positive dispensing; the series remains positive through the final fiscal year.",
+      "years_with_year_on_year_increase": [
+        2019
+      ],
+      "annual_change_pct": -50.34194268270864,
+      "annual_change_hac95": [
+        -64.98042734640492,
+        -29.584444649862284
+      ],
+      "annual_change_boot95": [
+        -72.79005670202712,
+        -22.692977696200973
+      ],
+      "annual_change_p": 8.552727870895576e-05,
+      "n_obs": 7
+    },
+    "rebound_within_censoring_bound": true,
+    "reappeared_fy": 2024
+  },
+  "removed_invalid_constructs": [
+    "Combined HCV treatment-course volume (FY2014 26,307 -> FY2015 92,589 -> FY2024 7,950): removed from primary results because mixed-indication peginterferon entered the sum.",
+    "Exact IFN-free HCV treatment share (50.9% -> 97.0%): removed from primary results because denominator included mixed-indication peginterferon.",
+    "Combined-volume segmented regression (-23.4%/yr, slope change -1.26): replaced by HCV-specific DAA course-equivalent and tablet segmented regressions.",
+    "HCV-specific peginterferon wording: removed; peginterferon is classified as mixed-indication legacy dispensing."
+  ]
+}
