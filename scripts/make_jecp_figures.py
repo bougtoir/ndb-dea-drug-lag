@@ -244,7 +244,7 @@ def make_figure3():
     box(
         2, 34, 24, 22,
         "LAYER A: OBSERVED\nUTILIZATION",
-        "• Dispensed quantities\n• Prescriptions / starts\n• Course-equivalents\n\nHigh descriptive accuracy\nwhen measured nationally\n(e.g., NDB Open Data)",
+        "• Dispensed quantities\n• Prescriptions / starts\n• Course-equivalents\n\nHigh observed-data accuracy\nwhen measured nationally\n(e.g., NDB Open Data)",
         fc="#EBF5FB", ec=C_BLUE, title_color=C_BLUE,
     )
 
@@ -256,10 +256,10 @@ def make_figure3():
         fc="#FDEDEC", ec=C_ORANGE, title_color=C_ORANGE,
     )
 
-    # Barrier 2: State-Identification Failure
+    # Barrier 2: Underidentification of Underlying State
     box(
         31, 22, 28, 17,
-        "BARRIER 2: STATE IDENTIFICATION",
+        "BARRIER 2: UNDERIDENTIFICATION",
         "Observational equivalence: the same\nsurge-peak-decline trajectory can\narise from multiple combinations of\nneed, access, demand, & phase.",
         fc="#FEF5E7", ec="#B9770E", title_color="#9A5B00",
     )
@@ -310,7 +310,7 @@ def make_figure3():
             fontsize=7.6, color="#006B4E", style="italic")
 
     ax.set_title(
-        "Four-Layer Measurement-Validity Framework: Why Utilization Indicators Are Observations, Not Explanations",
+        "Four-Layer Analytic Framework: Why Utilization Indicators Are Observations, Not Explanations",
         fontsize=11, fontweight="bold", pad=6,
     )
     return _save_fig(fig, "JECP_FIGURE_3")
@@ -332,8 +332,8 @@ def make_pptx(pngs):
             "Peginterferon alfa-2a (chronic HCV + chronic active HBV) rose from 51.2% of published peginterferon dispensing in FY2014 to 100.0% in FY2019–FY2024.",
         ),
         (
-            "Figure 3. Four-Layer Measurement-Validity and State-Identification Framework",
-            "Routine utilization indicators can achieve high descriptive accuracy (Layer A) while remaining invalid or underidentified as proxies for clinical state (Layer B), programme state (Layer C), or evaluative verdicts (Layer D) without triangulation.",
+            "Figure 3. Four-Layer Analytic Framework for Evaluating Routine Utilization Indicators",
+            "Routine utilization indicators can achieve high observed-data accuracy (Layer A) while remaining invalid or underidentified as proxies for clinical state (Layer B), programme state (Layer C), or evaluative verdicts (Layer D) without triangulation.",
         ),
     ]
 
