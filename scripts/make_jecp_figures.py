@@ -213,8 +213,8 @@ def make_figure2(d):
     ax2.legend(loc="upper center", ncol=1, fontsize=8.0)
     ax2.text(
         0.5, 0.04,
-        "Post-2016 peginterferon tail is 89%–100% alfa-2a (HBV-indicated);\n"
-        "aggregate peginterferon cannot serve as an HCV-specific denominator.",
+        "Post-FY2016 peginterferon tail is 89%–100% alfa-2a, a product with\n"
+        "an HBV indication; aggregate peginterferon is therefore not HCV-specific.",
         transform=ax2.transAxes, ha="center", va="bottom", fontsize=7.6,
         bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="#CCCCCC", alpha=0.92),
     )
