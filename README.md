@@ -47,8 +47,8 @@ python3 scripts/its_analysis.py        # -> results/its_summary.json
 # 2. Measurement-validity evaluation pipeline (primary current analysis)
 python3 scripts/jecp_analysis.py       # -> results/jecp_summary.json
 python3 scripts/make_jecp_figures.py   # -> 500 dpi TIFF, 300 dpi PNG, editable PPTX
-python3 scripts/make_jecp_submission.py # -> DOCX package + submission ZIP
 ```
+*(Manuscript DOCX and submission ZIP generation scripts are kept in the private authoring repository and excluded from the public code/data mirror.)*
 
 ## Public Repository
 All analysis scripts, derived datasets, and reproducible figure/manuscript generators are openly available at **https://github.com/bougtoir/ndb-dea-drug-lag**.
